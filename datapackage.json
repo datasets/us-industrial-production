@@ -1,0 +1,145 @@
+{
+  "name": "us-industrial-production",
+  "title": "US Industrial Production and Capacity Utilization, Monthly since 1919",
+  "description": "US industrial output in November 2026 was just below its September 2018 peak: after rising about twentyfold between 1919 and 2018, it has been level for eight years, apart from the 2020 slump. Output fell 54% in the Great Depression, from 1929 to 1932; since the post-war years the deepest falls were 17%, in 2008-09 and in the spring of 2020. The industrial production index (total and manufacturing) and capacity utilization, monthly since 1919, from the Federal Reserve Board.",
+  "keywords": [
+    "industrial production",
+    "manufacturing",
+    "capacity utilization",
+    "economy",
+    "recession",
+    "Federal Reserve",
+    "united states"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "path": "https://www.federalreserve.gov/disclaimer.htm",
+      "title": "Public domain (Federal Reserve Board data; may be copied and distributed without permission, citing the Board)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization (Data Download Program package, release of 16 December 2026)",
+      "path": "https://www.federalreserve.gov/releases/g17/current/default.htm"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "status": "structured",
+  "resources": [
+    {
+      "name": "us-industrial-production",
+      "path": "data/us-industrial-production.csv",
+      "title": "US industrial production index and capacity utilization, monthly since January 1919",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "month"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Month (YYYY-MM)."
+          },
+          {
+            "name": "industrial_production",
+            "type": "number",
+            "description": "Industrial production, total index (manufacturing, mining and electric and gas utilities), seasonally adjusted, 2022 = 100 (series IP.B50001.S)."
+          },
+          {
+            "name": "industrial_production_nsa",
+            "type": "number",
+            "description": "The same, not seasonally adjusted (IP.B50001.N)."
+          },
+          {
+            "name": "manufacturing_production",
+            "type": "number",
+            "description": "Manufacturing (SIC definition) production index, seasonally adjusted, 2022 = 100 (IP.B00004.S)."
+          },
+          {
+            "name": "capacity_utilization",
+            "type": "number",
+            "description": "Capacity utilization, total industry: output as a share of sustainable maximum output, seasonally adjusted. Per cent. From January 1967 (CAPUTL.B50001.S)."
+          },
+          {
+            "name": "manufacturing_capacity_utilization",
+            "type": "number",
+            "description": "Capacity utilization, manufacturing (SIC). Per cent. From January 1948 (CAPUTL.B00004.S)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "index",
+      "title": "US industrial output is no higher than in 2018, after a century of growth",
+      "description": "US industrial production index (manufacturing, mining and utilities), seasonally adjusted, 2022 = 100, monthly since January 1919, log scale (Federal Reserve Board, G.17).",
+      "resources": [
+        "us-industrial-production"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "toDate(datum.month + '-01')",
+            "as": "d"
+          },
+          {
+            "calculate": "toNumber(datum.industrial_production)",
+            "as": "ip"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 1.5,
+          "color": "#111827"
+        },
+        "encoding": {
+          "x": {
+            "field": "d",
+            "type": "temporal",
+            "axis": {
+              "title": null,
+              "format": "%Y",
+              "tickCount": 12
+            }
+          },
+          "y": {
+            "field": "ip",
+            "type": "quantitative",
+            "scale": {
+              "type": "log",
+              "domain": [
+                3,
+                120
+              ]
+            },
+            "axis": {
+              "title": "Industrial production index (2022 = 100, log scale)"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "month",
+              "title": "Month"
+            },
+            {
+              "field": "ip",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Index (2022 = 100)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
