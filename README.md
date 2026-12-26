@@ -4,7 +4,7 @@ US industrial output in November 2026 was just below its September 2018 peak. Af
 
 - **The Great Depression cut industrial output by more than half**: the index fell 54% from July 1929 to July 1932.
 - **Since the post-war years, the two biggest falls were 17% each**: from December 2007 to June 2009, and from February to April 2020, when the pandemic shut factories. Earlier, output fell by a third in 1937-38 and again as war production wound down in 1944-46.
-- **Factories are running below their long-run average**: capacity utilization was 76.7% in November 2026, against an average of 79.4% from 1972 to 2025.
+- **Industry is running below its long-run average**: factories, mines and utilities together used 76.7% of their capacity in November 2026, against an average of 79.4% from 1972 to 2025. Factories alone used 77.1%, against 78.2%.
 
 ## Data
 
