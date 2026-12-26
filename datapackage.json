@@ -78,7 +78,7 @@
   "views": [
     {
       "name": "index",
-      "title": "US industrial output is no higher than in 2018, after a century of growth",
+      "title": "US industrial output in November 2026 was no higher than in 2018, after a century of growth",
       "description": "US industrial production index (manufacturing, mining and utilities), seasonally adjusted, 2022 = 100, monthly since January 1919, log scale (Federal Reserve Board, G.17).",
       "resources": [
         "us-industrial-production"
