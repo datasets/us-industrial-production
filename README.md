@@ -18,4 +18,4 @@ Board of Governors of the Federal Reserve System, [G.17 Industrial Production an
 
 ## Upkeep
 
-Frozen snapshot of the 16 December 2026 release, retrieved 19 December 2026. The Federal Reserve is retiring the Data Download Program package this build reads (on 31 March 2027), so a refresh job would need a new source; to rebuild from a saved package, run `python3 scripts/build.py path/to/FRB_G17.zip` (standard library only).
+Frozen snapshot of the 16 December 2026 release, retrieved 19 December 2026. It reads the XML file on the G.17 release page. To rebuild from a saved package, run `python3 scripts/build.py path/to/FRB_G17.zip` (standard library only).
