@@ -1,4 +1,4 @@
-US industrial output in November 2026 was just below its September 2018 peak. After growing about twentyfold between 1919 and 2018, the output of America's factories, mines and utilities has been level for eight years, apart from the 2020 slump. This dataset gives the Federal Reserve's industrial production index, for all industry and for manufacturing, and capacity utilization, every month since 1919.
+US industrial output in November 2026 was just below its September 2018 peak. After growing about twentyfold between 1919 and 2018, the output of America's factories, mines and utilities has been level for eight years, apart from the 2020 slump. This dataset gives the Federal Reserve's industrial production index, for all industry and for manufacturing, every month since 1919, and how much of its capacity industry was using, since 1967 (manufacturing since 1948).
 
 ## What stands out
 
