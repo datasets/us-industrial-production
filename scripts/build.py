@@ -20,7 +20,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-URL = "https://www.federalreserve.gov/datadownload/Output.aspx?rel=G17&filetype=zip"
+URL = "https://www.federalreserve.gov/releases/g17/data/FRB_g17_xml.zip"
 UA = "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)"
 SERIES = {"IP.B50001.S": "industrial_production", "IP.B50001.N": "industrial_production_nsa",
           "IP.B00004.S": "manufacturing_production", "CAPUTL.B50001.S": "capacity_utilization",
